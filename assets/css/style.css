@@ -2229,6 +2229,20 @@ h1 em {
   }
 }
 
+/* Rodapé em celulares estreitos, incluindo aparelhos Xiaomi */
+@media (max-width: 480px) {
+  .marca-gigante {
+    height: clamp(46px, 13vw, 54px);
+  }
+
+  .marca-gigante img {
+    width: 120%;
+    left: 50%;
+    top: 0;
+    transform: translate(-50%, -30%);
+  }
+}
+
 /* ==================================================
    ACESSIBILIDADE — MOVIMENTO REDUZIDO
    ================================================== */
