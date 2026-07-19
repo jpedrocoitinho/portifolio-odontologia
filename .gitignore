@@ -1,0 +1,8 @@
+node_modules/
+medico_files/
+.agents/
+.codex/
+RTK.md
+.DS_Store
+Thumbs.db
+*.log
